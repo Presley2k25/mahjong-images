@@ -25,3 +25,4 @@ jobs:
         with:
           name: mahjong-apk
           path: mahjong-kotlin/app/build/outputs/apk/debug/app-debug.apk
+        
